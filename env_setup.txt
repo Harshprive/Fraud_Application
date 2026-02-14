@@ -1,0 +1,4 @@
+python -m venv fraud_application
+fraud_application\Scripts\activate
+
+python app.py
